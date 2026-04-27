@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Доставка газа</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:#0b1220;color:#fff}
+
+header{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:20px 40px;background:#111827;position:sticky;top:0
+}
+
+.menu{font-size:28px;cursor:pointer}
+
+.hero{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:80px 60px
+}
+
+
+
+.hero h1{
+ font-size:48px;
+ background:linear-gradient(90deg,#3b82f6,#60a5fa);
+ -webkit-background-clip:text;color:transparent
+}
+
+.btn{
+ background:linear-gradient(135deg,#3b82f6,#2563eb);
+ border:none;padding:14px 28px;border-radius:12px;
+ color:#fff;cursor:pointer;margin-top:20px
+}
+.section{padding:70px 60px;text-align:center}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;margin-top:40px
+}
+
+.card{
+ background:#111827;padding:25px;border-radius:16px;
+ transition:.3s
+}
+.card:hover{transform:translateY(-8px)}
+
+.truck{width:400px}
+
+.volume-buttons{
+ display:flex;justify-content:center;gap:10px;margin:20px 0
+}
+.volume-buttons button{
+ padding:10px 20px;border:none;border-radius:10px;
+ background:#1e293b;color:white;cursor:pointer
+}
+.volume-buttons button.active{background:#3b82f6}
+
+.review{
+ background:#fff;color:#000;padding:20px;border-radius:20px;
+ max-width:600px;margin:30px auto
+}
+
+.faq{max-width:700px;margin:0 auto;text-align:left}
+.faq-item{border-bottom:1px solid #374151;padding:15px 0;cursor:pointer}
+.faq-item p{display:none;color:#9ca3af;margin-top:10px}
+
+.form{
+ display:flex;gap:40px;align-items:center;justify-content:center
+}
+.form input,.form textarea{
+ width:250px;padding:10px;border-radius:8px;border:none;margin:5px 0
+}.footer{padding:30px;text-align:center;color:#9ca3af}
+
+@media(max-width:900px){
+ .hero{flex-direction:column;text-align:center}
+ .grid{grid-template-columns:1fr}
+ .form{flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="menu">☰</div>
+ <h2>Доставка газа</h2>
+ <div>+998 90 123 45 67</div>
+</header>
+
+<section class="hero">
+ <div>
+   <h1>Доставим газ за 4 часа</h1>
+   <p>В любую точку вашего города</p>
+   <button class="btn">Заказать газ</button>
+ </div>
+ <img class="truck" src="2.jpg" style=" background-color: #111827">
+</section>
+
+<section class="section">
+ <h2>Преимущества</h2>
+ <div class="grid">
+   <div class="card">Любые объемы поставки</div>
+   <div class="card">Удобная оплата</div>
+   <div class="card">Чистый газ</div>
+   <div class="card">Шланги до 50м</div>
+   <div class="card">Доставка 24/7</div>
+   <div class="card">Опытный персонал</div>
+ </div>
+</section>
+
+<section class="section">
+ <h2>Выберите объем</h2>
+ <div class="volume-buttons">
+   <button class="active">2000л</button>
+   <button>6000л</button>
+   <button>10000л</button>
+   <button>40000л</button>
+ </div>
+ <button class="btn">Заказать газ</button>
+</section>
+
+<section class="section">
+ <h2>Отзывы</h2>
+ <div class="review">
+   <strong>Ольга И.</strong>
+   <p>Очень хорошая компания, быстро доставили газ.</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2>FAQ</h2>
+ <div class="faq">
+   <div class="faq-item">Есть ли инженеры?
+     <p>Да, у нас есть специалисты.</p>
+   </div>
+   <div class="faq-item">Работаете 24/7?
+     <p>Да, круглосуточно.</p>
+   </div>
+ </div>
+</section>
+<section class="section">
+ <h2>Связаться</h2>
+ <div class="form">
+   <div>
+     <input placeholder="Имя"><br>
+     <input placeholder="Телефон"><br>
+     <textarea placeholder="Ваш вопрос"></textarea><br>
+     <button class="btn">Отправить</button>
+   </div>
+   <img src="https://cdn-icons-png.flaticon.com/512/1946/1946429.png" width="200">
+ </div>
+</section>
+
+<div class="footer">
+ © 2026 Газ доставка
+</div>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item=>{
+ item.addEventListener('click',()=>{
+   let p=item.querySelector('p');
+   p.style.display=p.style.display==='block'?'none':'block';
+ })
+})
+</script>
+</body>
+</html>
